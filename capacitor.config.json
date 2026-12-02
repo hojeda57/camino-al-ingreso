@@ -1,0 +1,11 @@
+{
+  "appId": "ar.hojeda.caminoalingreso",
+  "appName": "Camino al Ingreso",
+  "webDir": "www",
+  "android": {
+    "allowMixedContent": false
+  },
+  "server": {
+    "androidScheme": "https"
+  }
+}

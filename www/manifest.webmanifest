@@ -1,0 +1,16 @@
+{
+  "name": "Camino al Ingreso — Ciencia de Datos e IA",
+  "short_name": "Preingreso",
+  "description": "Preparación para el ingreso a la Tecnicatura Superior en Ciencia de Datos e Inteligencia Artificial",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#F7F5F0",
+  "theme_color": "#3D405B",
+  "lang": "es-AR",
+  "icons": [
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any maskable" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable" }
+  ]
+}

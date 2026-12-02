@@ -1,0 +1,45 @@
+{
+  "name": "camino-al-ingreso",
+  "productName": "Camino al Ingreso",
+  "version": "1.0.0",
+  "description": "Preparación para el curso de preingreso a la Tecnicatura Superior en Ciencia de Datos e Inteligencia Artificial",
+  "main": "electron/main.js",
+  "author": "Horacio Ojeda",
+  "license": "MIT",
+  "private": true,
+  "scripts": {
+    "start": "electron .",
+    "serve": "npx --yes http-server www -p 8080 -c-1",
+    "dist:win": "electron-builder --win portable nsis --x64",
+    "cap:add": "npx cap add android",
+    "cap:sync": "npx cap sync android",
+    "apk": "npx cap sync android && cd android && ./gradlew assembleDebug"
+  },
+  "devDependencies": {
+    "electron": "^33.2.0",
+    "electron-builder": "^25.1.8",
+    "@capacitor/cli": "^6.2.0"
+  },
+  "dependencies": {
+    "@capacitor/android": "^6.2.0",
+    "@capacitor/core": "^6.2.0"
+  },
+  "build": {
+    "appId": "ar.hojeda.caminoalingreso",
+    "productName": "Camino al Ingreso",
+    "directories": { "output": "dist" },
+    "files": ["electron/**/*", "www/**/*", "resources/icon.ico", "package.json"],
+    "win": {
+      "icon": "resources/icon.ico",
+      "target": ["portable", "nsis"]
+    },
+    "portable": { "artifactName": "CaminoAlIngreso-${version}-portable.exe" },
+    "nsis": {
+      "artifactName": "CaminoAlIngreso-${version}-instalador.exe",
+      "oneClick": false,
+      "allowToChangeInstallationDirectory": true,
+      "createDesktopShortcut": true,
+      "shortcutName": "Camino al Ingreso"
+    }
+  }
+}
